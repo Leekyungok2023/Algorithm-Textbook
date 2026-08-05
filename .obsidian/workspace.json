@@ -37,12 +37,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01. 해시/05.베스트앨범.md",
+                "file": "02. 정렬/00.정렬_개념과_팁.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "05.베스트앨범"
+              "title": "00.정렬_개념과_팁"
             }
           }
         ],
@@ -124,7 +124,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "01. 해시/05.베스트앨범.md",
+                "file": "02. 정렬/00.정렬_개념과_팁.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -143,7 +143,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "01. 해시/05.베스트앨범.md",
+                "file": "02. 정렬/00.정렬_개념과_팁.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -186,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "01. 해시/05.베스트앨범.md",
+                "file": "02. 정렬/00.정렬_개념과_팁.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -215,11 +215,18 @@
   },
   "active": "b7baac00656ea005",
   "lastOpenFiles": [
+    "01. 해시/00.해시_개념과_팁.md",
+    "02. 정렬/00.정렬_개념과_팁.md",
+    "02. 정렬/03.H-Index.md",
+    "02. 정렬/02.가장_큰_수.md",
+    "02. 정렬/01.K번째수.md",
+    "01. 해시/05.베스트앨범.md",
+    "01. 해시/04.의상.md",
+    "01. 해시/03.전화번호_목록.md",
+    "01. 해시/02.폰켓몬.md",
+    "01. 해시/01.완주하지_못한_선수.md",
     "00. 시작하기/99.알고리즘 문제별 학습 문서 템플릿.md",
     "README.md",
-    "01. 해시/01.완주하지_못한_선수.md",
-    "01. 해시/05.베스트앨범.md",
-    "01. 해시/00.해시_개념과_팁.md",
     "README",
     "10. 그래프/03.방의_개수.md",
     "10. 그래프/02.순위.md",
@@ -235,13 +242,6 @@
     "08. DFS_BFS/03.네트워크.md",
     "08. DFS_BFS/02.게임_맵_최단거리.md",
     "08. DFS_BFS/01.타겟_넘버.md",
-    "08. DFS_BFS/00.DFS_BFS_개념과_팁.md",
-    "07. 동적계획법/05.사칙연산.md",
-    "07. 동적계획법/04.도둑질.md",
-    "07. 동적계획법/03.등굣길.md",
-    "07. 동적계획법/02.정수_삼각형.md",
-    "07. 동적계획법/01.N으로_표현.md",
-    "07. 동적계획법/00.동적계획법_개념과_팁.md",
     "10. 그래프",
     "09. 이분탐색",
     "08. DFS_BFS",
