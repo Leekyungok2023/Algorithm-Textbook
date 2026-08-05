@@ -16,8 +16,23 @@
               "icon": "lucide-git-fork",
               "title": "그래프 뷰"
             }
+          },
+          {
+            "id": "6683b6aac11ecc13",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01. 해시/00. 해시란.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00. 해시란"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -95,6 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "01. 해시/00. 해시란.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,6 +129,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "01. 해시/00. 해시란.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -155,6 +172,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "01. 해시/00. 해시란.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -181,8 +199,9 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "64535390a69b65ef",
+  "active": "b131f6ffb5dbb84b",
   "lastOpenFiles": [
+    "01. 해시/00. 해시란.md",
     "10. 그래프",
     "09. 이분탐색",
     "08. DFS_BFS",
@@ -193,7 +212,6 @@
     "03. 스택_큐",
     "02. 정렬",
     "01. 해시",
-    "00. 시작하기",
     "환영합니다!.md"
   ]
 }
